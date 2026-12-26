@@ -1,0 +1,10 @@
+# Cangjie module manifest for nop-cangjie (aligned with nop-moonbit/moon.mod).
+# Docs: ~/sources/cangjie/official/cangjie_docs/docs/dev-guide/source_zh_cn/compile_and_build/cjpm_usage.md
+[package]
+  cjc-version = "1.0.0"
+  name = "nop_cangjie"
+  description = "Nop platform research workspace on Cangjie + ecosystem seed, AGE-governed."
+  version = "0.1.0"
+  output-type = "static"
+  src-dir = "src"
+  target-dir = "target"

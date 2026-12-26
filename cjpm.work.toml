@@ -1,0 +1,10 @@
+# Workspace member manifest — Cangjie equivalent of nop-moonbit/moon.work.
+# cjpm uses [workspace] in a root cjpm.toml, which is mutually exclusive with
+# [package]; this file records the logical workspace members of nop-cangjie for
+# tooling and release-readiness checks while keeping the root package buildable.
+members = [
+  ".",
+  "cmd/main",
+  "modules/nop-core",
+  "modules/nop-eql",
+]

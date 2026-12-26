@@ -1,0 +1,6 @@
+[package]
+  cjc-version = "1.0.0"
+  name = "pb4b_cross_pkg_write"
+  version = "0.1.0"
+  output-type = "static"
+  src-dir = "."

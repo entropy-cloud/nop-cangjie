@@ -1,0 +1,6 @@
+[package]
+  cjc-version = "1.0.0"
+  name = "pb2b_open_trait_plugin"
+  version = "0.1.0"
+  output-type = "static"
+  src-dir = "."

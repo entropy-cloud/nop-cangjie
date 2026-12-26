@@ -1,0 +1,6 @@
+[package]
+  cjc-version = "1.0.0"
+  name = "time_series"
+  version = "0.1.0"
+  output-type = "static"
+  src-dir = "."

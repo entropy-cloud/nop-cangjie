@@ -1,0 +1,18 @@
+# Lessons Index
+
+Writing convention and structure: follow `docs/age-guides/lesson-writing.md`.
+
+Use this directory for numbered reusable lessons learned from development.
+
+These are not day-by-day notes. They are durable engineering lessons that should help future sessions avoid repeating the same mistake.
+
+Numbered filenames `NN-<short-rule-statement>.md`; when a bug, retrospective, or audit reveals a repeatable pattern, record it here per the guide and consider the promotion ladder.
+
+## Index
+
+| NN | Lesson | Date |
+| --- | --- | --- |
+| 01 | [verify normative claims with the compiler](01-verify-normative-claims-with-the-compiler.md) | 2026-12-21 |
+| 02 | [accept-before-roadmap-tick](02-accept-before-roadmap-tick.md) | 2026-12-23 |
+| 03 | [cjpm coordinate upgrade requires API-break check](03-cjpm-coordinate-upgrade-api-break-check.md) | 2026-12-24 |
+| 04 | [doc paths are written in full](04-doc-paths-are-written-in-full.md) | 2026-12-26 |

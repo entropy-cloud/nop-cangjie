@@ -1,0 +1,8 @@
+.DS_Store
+_tmp/
+tmp/
+target/
+.cjpm/
+cjpm.lock
+*.cjo
+*.cjd

@@ -1,0 +1,6 @@
+[package]
+  cjc-version = "1.0.0"
+  name = "pc1a_quickcheck_two_args"
+  version = "0.1.0"
+  output-type = "static"
+  src-dir = "."

@@ -1,0 +1,6 @@
+[package]
+  cjc-version = "1.0.0"
+  name = "pa5a_unused_var"
+  version = "0.1.0"
+  output-type = "static"
+  src-dir = "."

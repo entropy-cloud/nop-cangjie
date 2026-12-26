@@ -1,0 +1,6 @@
+[package]
+  cjc-version = "1.0.0"
+  name = "pb7c_pub_using_alias"
+  version = "0.1.0"
+  output-type = "static"
+  src-dir = "."

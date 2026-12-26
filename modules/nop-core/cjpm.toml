@@ -1,0 +1,8 @@
+[package]
+  cjc-version = "1.0.0"
+  name = "nop_core"
+  version = "0.1.0"
+  output-type = "static"
+  src-dir = "."
+
+[dependencies]

@@ -1,0 +1,56 @@
+name: check
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+jobs:
+  cangjie:
+    name: cangjie (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Cangjie toolchain
+        uses: cangjie-community/setup-cangjie@04293a8a813bfd4b6c2fce22701b52ae1050d100
+        with:
+          version: 0.1.20261207
+
+      - name: moon version
+        run: moon version --all
+
+      - name: cjpm build
+        run: cjpm build --deny-warn
+
+      - name: format diff
+        run: |
+          cjfmt
+          git diff --exit-code
+
+      - name: cjpm test
+        run: cjpm test --target all
+
+  age-docs:
+    name: age doc guards
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: doc references
+        run: node tools/check-doc-references.mjs
+
+      - name: doc timeliness
+        run: node tools/check-doc-timeliness.mjs
+
+      - name: garbled-text gate
+        run: node tools/check-docs-garbled.mjs --blocking
